@@ -8,13 +8,22 @@
 
 https://www.useloom.com/share/ee19195790bd470db08d449997c0a260
 
-
 ***Manual guide***
-
 - Delete the default square
    - Right click to select (orange outline appears)
    - < X > to delete
 
 https://www.useloom.com/share/6c43e0b33ec443fd8b38064cc1932afe
+
+- Import OBJ: 
+   - File -> Import -> Wavefront (.obj)
+   - Choose the .obj file
+   - When loaded press and hold "G" key to move the object
+
+https://www.useloom.com/share/b6d2699076c841f0a782fabd33ad3369
+
+
+
+
 
 
