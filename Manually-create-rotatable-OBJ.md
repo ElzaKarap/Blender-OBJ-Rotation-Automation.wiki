@@ -83,5 +83,8 @@ https://www.useloom.com/share/e2378b3759994e83b7ba57982c0c4f3b
 
 https://www.useloom.com/share/f8018485a77c4413bd6d6469b753824b
 
+- Render the animation with the background
 
+https://www.useloom.com/share/e2378b3759994e83b7ba57982c0c4f3b
 
+- import rendered .png files to http://gifmaker.me/
