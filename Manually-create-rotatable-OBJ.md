@@ -88,3 +88,7 @@ https://www.useloom.com/share/f8018485a77c4413bd6d6469b753824b
 https://www.useloom.com/share/e2378b3759994e83b7ba57982c0c4f3b
 
 - import rendered .png files to http://gifmaker.me/
+
+> for automation probably need to use ffmpeg: https://gist.github.com/gka/148bbad67871fa6ca8d0b97e4eee94b5
+
+https://www.useloom.com/share/14010150e86a45a69f40c19feb0b8770
