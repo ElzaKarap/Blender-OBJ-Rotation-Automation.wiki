@@ -1,6 +1,7 @@
 ### Running the script in Blender
 
 - Run blender from the terminal
+> Script is not finished: Particularly major things that are missing (1) background not set (2) lights not set (3) does not render by rotation fragments (4) not generates .gif rotation animation (5) code revision is needed (this is my first Pythin code). Below this section is the manual step-by-step guide of rendering .gif animation with blender and third party gif creator online tool.
 
 `cd C:\Program Files\Blender Foundation\Blender`
 
