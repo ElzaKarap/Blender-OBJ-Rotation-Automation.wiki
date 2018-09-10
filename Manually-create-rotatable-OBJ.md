@@ -36,6 +36,7 @@ https://www.useloom.com/share/226af0eaa179491ca4918ee2067b953b
     - View -> Align View -> Align Active Camera
     - Scale to keep margins between object edges and the scene borders
     - Select View -> Camera to see how the object will be rendered
+    - on the right menu (press "n" to see) select "Lock camera to view" checkbox
 
 https://www.useloom.com/share/0ab03c52122f461b80ef79bfa0db7eb0
 
@@ -57,5 +58,11 @@ https://www.useloom.com/share/0ab03c52122f461b80ef79bfa0db7eb0
 
     - 45 degree to the camera (key light), 90 degrees from the key light (secondary), third one behind
     - Size to ~40
+
+- Record the rotation
+    - click to timeline and press "s" at 0 frame to indicate the start frame
+    - click to timeline and press "e" at 40 frame to indicate the end frame
+    - press "i" to keyframe the start and end positions
+    - 
 
 
