@@ -73,3 +73,4 @@ https://www.useloom.com/share/b0b3a05281aa476b9cd61f2c25532220
 
 https://www.useloom.com/share/4a427d7e754a4166ae02e21e5f8040d3
 
+![background](https://github.com/ElzaKarap/Blender-OBJ-Rotation-Automation/blob/master/background.png)
