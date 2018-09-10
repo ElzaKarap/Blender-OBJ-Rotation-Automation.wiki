@@ -1,6 +1,4 @@
-**Running the script in Blender**
-
-> source: https://www.youtube.com/watch?v=a7DTNLmqbHA
+### Running the script in Blender
 
 - Run blender from the terminal
 
@@ -10,7 +8,10 @@
 
 https://www.useloom.com/share/90ec4c13089c464284c6574b9982ad60
 
-***Manual guide***
+***
+
+### Manual guide
+ 
 - Delete the default square
      - Right click to select (orange outline appears)
      - < X > to delete
@@ -84,6 +85,7 @@ https://www.useloom.com/share/e2378b3759994e83b7ba57982c0c4f3b
 https://www.useloom.com/share/f8018485a77c4413bd6d6469b753824b
 
 - Render the animation with the background
+> source: https://www.youtube.com/watch?v=a7DTNLmqbHA
 
 https://www.useloom.com/share/e2378b3759994e83b7ba57982c0c4f3b
 
