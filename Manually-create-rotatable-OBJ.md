@@ -22,6 +22,10 @@ https://www.useloom.com/share/6c43e0b33ec443fd8b38064cc1932afe
 
 https://www.useloom.com/share/b6d2699076c841f0a782fabd33ad3369
 
+- Set origin to geometry
+
+https://www.useloom.com/share/226af0eaa179491ca4918ee2067b953b
+
 
 
 
