@@ -51,6 +51,8 @@ https://www.useloom.com/share/0ab03c52122f461b80ef79bfa0db7eb0
     - scroll down to set an opacity to 50% (or so)
     - press F12 to see how the object will be rendered
     - select Editor view icon (next to View selector) to "3D View" to change back to an editor mode
+
+![background](https://github.com/ElzaKarap/Blender-OBJ-Rotation-Automation/blob/master/background.png)
    
 - Render borders
 > Render border tutorial:  https://www.youtube.com/watch?v=94UsZw6mTaE
@@ -75,8 +77,6 @@ https://www.useloom.com/share/b0b3a05281aa476b9cd61f2c25532220
 https://www.useloom.com/share/f8018485a77c4413bd6d6469b753824b
 
 - Set background
-
-![background](https://github.com/ElzaKarap/Blender-OBJ-Rotation-Automation/blob/master/background.png)
 
 https://www.useloom.com/share/e2378b3759994e83b7ba57982c0c4f3b
 
