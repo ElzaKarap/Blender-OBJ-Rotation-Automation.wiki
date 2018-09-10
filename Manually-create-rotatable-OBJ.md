@@ -73,4 +73,15 @@ https://www.useloom.com/share/b0b3a05281aa476b9cd61f2c25532220
 
 https://www.useloom.com/share/4a427d7e754a4166ae02e21e5f8040d3
 
+- Set background
+
 ![background](https://github.com/ElzaKarap/Blender-OBJ-Rotation-Automation/blob/master/background.png)
+
+https://www.useloom.com/share/e2378b3759994e83b7ba57982c0c4f3b
+
+- Add cameras to lighten the scene ( e.g. three-point lighting principal, or something simplier)
+
+https://www.useloom.com/share/f8018485a77c4413bd6d6469b753824b
+
+
+
