@@ -24,7 +24,8 @@ https://www.useloom.com/share/6c43e0b33ec443fd8b38064cc1932afe
 
 https://www.useloom.com/share/b6d2699076c841f0a782fabd33ad3369
 
-- hold "G" key to move the object
+- hold "g" key to move the object
+- hold "s" to scale the object
 
 - Set origin to geometry
 
@@ -32,7 +33,7 @@ https://www.useloom.com/share/226af0eaa179491ca4918ee2067b953b
 
 - Add a background image
 > background tutorial: https://www.youtube.com/watch?v=ABxXePrWZjM
-   - Press "N" key to pen the right panel
+   - Press "n" key to pen the right panel
    - scroll down to find the background image 
    - check the box -> choose background
    - scroll down to set an opacity to 50% (or so)
