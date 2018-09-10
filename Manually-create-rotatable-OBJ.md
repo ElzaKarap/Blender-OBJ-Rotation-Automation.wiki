@@ -47,6 +47,7 @@ https://www.useloom.com/share/0ab03c52122f461b80ef79bfa0db7eb0
     - check the box -> choose background
     - scroll down to set an opacity to 50% (or so)
     - press F12 to see how the object will be rendered
+    - select Editor view icon (next to View selector) to "3D View" to change back to an editor mode
    
 - Render borders
 > Render border tutorial:  https://www.youtube.com/watch?v=94UsZw6mTaE
