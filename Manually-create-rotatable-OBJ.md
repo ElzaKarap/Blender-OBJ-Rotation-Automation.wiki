@@ -46,6 +46,7 @@ https://www.useloom.com/share/0ab03c52122f461b80ef79bfa0db7eb0
     - scroll down to find the background image 
     - check the box -> choose background
     - scroll down to set an opacity to 50% (or so)
+    - press F12 to see how the object will be rendered
    
 - Render borders
 > Render border tutorial:  https://www.youtube.com/watch?v=94UsZw6mTaE
