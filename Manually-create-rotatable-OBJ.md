@@ -26,8 +26,13 @@ https://www.useloom.com/share/b6d2699076c841f0a782fabd33ad3369
 
 https://www.useloom.com/share/226af0eaa179491ca4918ee2067b953b
 
-
-
-
-
+- Add a background image
+> background tutorial: https://www.youtube.com/watch?v=ABxXePrWZjM
+   - Press "N" key
+   - scroll down to find the background image 
+   - check the box -> choose background
+   - scroll down to set an opacity to 50% (or so)
+   
+- Render borders
+> Render border tutorial:  https://www.youtube.com/watch?v=94UsZw6mTaE
 
