@@ -1,6 +1,8 @@
-**Runing the script in Blender**
+**Running the script in Blender**
 
-- Run blender from terminal
+> source: https://www.youtube.com/watch?v=a7DTNLmqbHA
+
+- Run blender from the terminal
 
 `cd C:\Program Files\Blender Foundation\Blender`
 
@@ -35,4 +37,10 @@ https://www.useloom.com/share/226af0eaa179491ca4918ee2067b953b
    
 - Render borders
 > Render border tutorial:  https://www.youtube.com/watch?v=94UsZw6mTaE
+
+- Set 3 point light 
+> Probably there is an easier way to light the scene in Python
+   - 45 degree to the camera (key light), 90 degrees from the key light (secondary), third one behind
+   - Size to ~40
+
 
