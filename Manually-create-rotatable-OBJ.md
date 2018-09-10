@@ -37,6 +37,7 @@ https://www.useloom.com/share/226af0eaa179491ca4918ee2067b953b
     - Scale to keep margins between object edges and the scene borders
     - Select View -> Camera to see how the object will be rendered
 
+https://www.useloom.com/share/0ab03c52122f461b80ef79bfa0db7eb0
 
 - Add a background image
 > background tutorial: https://www.youtube.com/watch?v=ABxXePrWZjM
