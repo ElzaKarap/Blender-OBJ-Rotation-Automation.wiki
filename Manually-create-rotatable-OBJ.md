@@ -61,8 +61,11 @@ https://www.useloom.com/share/0ab03c52122f461b80ef79bfa0db7eb0
 
 - Record the rotation
     - click to timeline and press "s" at 0 frame to indicate the start frame
+    - click to the scene and press "i" key, select "rotation" from the list, to keyframe starting position
     - click to timeline and press "e" at 40 frame to indicate the end frame
-    - press "i" to keyframe the start and end positions
-    - 
+    - change the Z axis to 355 degrees, press enter
+    - click to the scene and press "i" key, select "rotation" from the list, to keyframe the end position
+    - For smooth linear rotation go to “Graph Editor” view -> Key -> Interpolation mode -> Linear 
 
+https://www.useloom.com/share/b0b3a05281aa476b9cd61f2c25532220
 
