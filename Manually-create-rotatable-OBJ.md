@@ -8,7 +8,7 @@
 
 `blender.exe`
 
-https://www.useloom.com/share/ee19195790bd470db08d449997c0a260
+https://www.useloom.com/share/90ec4c13089c464284c6574b9982ad60
 
 ***Manual guide***
 - Delete the default square
