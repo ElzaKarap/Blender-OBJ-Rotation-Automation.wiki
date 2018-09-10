@@ -12,16 +12,16 @@ https://www.useloom.com/share/ee19195790bd470db08d449997c0a260
 
 ***Manual guide***
 - Delete the default square
-   - Right click to select (orange outline appears)
-   - < X > to delete
+     - Right click to select (orange outline appears)
+     - < X > to delete
 
 https://www.useloom.com/share/6c43e0b33ec443fd8b38064cc1932afe
 
 - Import OBJ: 
-   - File -> Import -> Wavefront (.obj)
-   - Choose the .obj file
-   - When loaded press and hold "G" key to move the object
-
+    - File -> Import -> Wavefront (.obj)
+    - Choose the .obj file
+    - When loaded press and hold "G" key to move the object
+ 
 https://www.useloom.com/share/b6d2699076c841f0a782fabd33ad3369
 
 - hold "g" key to move the object
@@ -33,17 +33,19 @@ https://www.useloom.com/share/226af0eaa179491ca4918ee2067b953b
 
 - Add a background image
 > background tutorial: https://www.youtube.com/watch?v=ABxXePrWZjM
-   - Press "n" key to pen the right panel
-   - scroll down to find the background image 
-   - check the box -> choose background
-   - scroll down to set an opacity to 50% (or so)
+
+    - Press "n" key to pen the right panel
+    - scroll down to find the background image 
+    - check the box -> choose background
+    - scroll down to set an opacity to 50% (or so)
    
 - Render borders
 > Render border tutorial:  https://www.youtube.com/watch?v=94UsZw6mTaE
 
 - Set 3 point light 
 > Probably there is an easier way to light the scene in Python
-   - 45 degree to the camera (key light), 90 degrees from the key light (secondary), third one behind
-   - Size to ~40
+
+    - 45 degree to the camera (key light), 90 degrees from the key light (secondary), third one behind
+    - Size to ~40
 
 
