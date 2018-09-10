@@ -26,10 +26,17 @@ https://www.useloom.com/share/b6d2699076c841f0a782fabd33ad3369
 
 - hold "g" key to move the object
 - hold "s" to scale the object
+- use mouse's scrolling wheel to resize and reposition the scene
 
 - Set origin to geometry
 
 https://www.useloom.com/share/226af0eaa179491ca4918ee2067b953b
+
+- Point the camera to the object
+    - View -> Align View -> Align Active Camera
+    - Scale to keep margins between object edges and the scene borders
+    - Select View -> Camera to see how the object will be rendered
+
 
 - Add a background image
 > background tutorial: https://www.youtube.com/watch?v=ABxXePrWZjM
