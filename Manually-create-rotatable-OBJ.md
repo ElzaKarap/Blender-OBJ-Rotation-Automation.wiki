@@ -55,13 +55,7 @@ https://www.useloom.com/share/0ab03c52122f461b80ef79bfa0db7eb0
 - Render borders
 > Render border tutorial:  https://www.youtube.com/watch?v=94UsZw6mTaE
 
-- Set 3 point light 
-> Probably there is an easier way to light the scene in Python
-
-    - 45 degree to the camera (key light), 90 degrees from the key light (secondary), third one behind
-    - Size to ~40
-
-- Record the rotation
+- Generate the rotation clip on timeline
     - click to timeline and press "s" at 0 frame to indicate the start frame
     - click to the scene and press "i" key, select "rotation" from the list, to keyframe starting position
     - click to timeline and press "e" at 40 frame to indicate the end frame
@@ -71,9 +65,14 @@ https://www.useloom.com/share/0ab03c52122f461b80ef79bfa0db7eb0
 
 https://www.useloom.com/share/b0b3a05281aa476b9cd61f2c25532220
 
-- To export go back to properties -> assign a png -> assign a folder to export -> assign a resolution click Animation
+- Set 3 point light 
+> Probably there is an easier way to light the scene in Python
 
-https://www.useloom.com/share/4a427d7e754a4166ae02e21e5f8040d3
+- Add cameras to lighten the scene ( e.g. three-point lighting principal, or something simplier)
+    - 45 degree to the camera (key light), 90 degrees from the key light (secondary), third one behind
+    - Size to ~40
+
+https://www.useloom.com/share/f8018485a77c4413bd6d6469b753824b
 
 - Set background
 
@@ -81,9 +80,9 @@ https://www.useloom.com/share/4a427d7e754a4166ae02e21e5f8040d3
 
 https://www.useloom.com/share/e2378b3759994e83b7ba57982c0c4f3b
 
-- Add cameras to lighten the scene ( e.g. three-point lighting principal, or something simplier)
+- To export go back to properties -> assign a png -> assign a folder to export -> assign a resolution click Animation
 
-https://www.useloom.com/share/f8018485a77c4413bd6d6469b753824b
+https://www.useloom.com/share/4a427d7e754a4166ae02e21e5f8040d3
 
 - Render the animation with the background
 > source: https://www.youtube.com/watch?v=a7DTNLmqbHA
