@@ -77,9 +77,6 @@ https://www.useloom.com/share/b0b3a05281aa476b9cd61f2c25532220
 https://www.useloom.com/share/f8018485a77c4413bd6d6469b753824b
 
 - To export go back to properties -> assign a png -> assign a folder to export -> assign a resolution click Animation
-
-https://www.useloom.com/share/4a427d7e754a4166ae02e21e5f8040d3
-
 - Render the animation with the background
 > source: https://www.youtube.com/watch?v=a7DTNLmqbHA
 
